@@ -25,7 +25,7 @@ if menu == "🏠 Home":
     col1, col2 = st.columns([1, 15])
 
     with col1:
-        st.image("logo.png", width=80)
+        st.image("./logo.png", width=80)
 
     with col2:
         st.title("Sistema de Análisis y Gestión Empresarial")
